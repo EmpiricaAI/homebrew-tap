@@ -13,8 +13,8 @@ class Empirica < Formula
 
   desc "Epistemic self-assessment framework for AI agents"
   homepage "https://github.com/EmpiricaAI/empirica"
-  url "https://files.pythonhosted.org/packages/source/e/empirica/empirica-1.20.2.tar.gz"
-  sha256 "e9bb799d07b97e717533e7244c4cb21fa80e860636ad270be720f83ae2fa453a"
+  url "https://files.pythonhosted.org/packages/source/e/empirica/empirica-1.20.3.tar.gz"
+  sha256 "51c5ee99c569aa67bdd2e12d663fe391fcdd106ee7598933403ab5375de3336c"
   license "MIT"
 
   depends_on "python@3.11"
